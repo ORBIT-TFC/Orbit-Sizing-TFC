@@ -1,0 +1,47 @@
+# Orbit Sizing TFC
+
+**ORBIT – Intelligent Sizing & Team Recommendation Engine**
+Trabalho Final de Curso 2026/27, Engenharia Informática, Universidade Lusófona, em colaboração com a CGI.
+
+| | |
+|---|---|
+| Grupo | Orbit Sizing |
+| Alunos | Gonçalo Oliveira (a22407799) e Francisco Graça (a22409338) |
+| Projeto | ORBIT (vários TFC que se articulam entre si: Backend, Risk, NBQ, Knowledge, Frontend, entre outros) |
+| Módulo | Sizing: estimar a dimensão e a composição de equipas (FTE e perfis) para serviços AMS |
+| Orientação | José Brás (com Luís Sousa), Universidade Lusófona e CGI |
+| Gestão do trabalho | Notion (página "Orbit Sizing TFC"), como decidido com a CGI |
+
+## Estado atual (27/11/2026)
+
+Estamos na fase de **levantamento de requisitos e escrita do relatório da 1.ª entrega intercalar** (entrega até 13/12/2026). Ainda **não há código**: só se pode codificar no ambiente da CGI, por razões de privacidade de dados, e ainda não temos computadores nem acessos a esse ambiente. Quando os tivermos, o código fica neste repositório.
+
+Este repositório reúne, para já, o registo do trabalho feito:
+
+| O quê | Onde |
+|---|---|
+| O que fizemos em cada semana, com datas e evidências | [docs/registo-atividades-semanal.md](docs/registo-atividades-semanal.md) |
+| Reuniões (notas e resumos) | [docs/reunioes/](docs/reunioes/) |
+| Decisões tomadas e por tomar | [docs/decisoes.md](docs/decisoes.md) |
+| Dependências com os outros módulos do ORBIT | [docs/dependencias.md](docs/dependencias.md) |
+| Requisitos do Sizing (funcionais e user stories) | [docs/requisitos-sizing.md](docs/requisitos-sizing.md) |
+| Datas e prazos | [docs/calendario.md](docs/calendario.md) |
+| Resumo do uso de ferramentas de IA (Anexo E do regulamento) | [docs/registo-uso-ia.md](docs/registo-uso-ia.md) |
+
+## Reuniões registadas
+
+| Data | Reunião |
+|---|---|
+| 23/10/2026 | 1.ª reunião com a CGI (apresentação) |
+| 05/11/2026 | Reunião de trabalho com a CGI (com o orientador) |
+| 19/11/2026 | Reunião de acompanhamento com a CGI |
+| 27/11/2026 | Sessão "TFC ULHT - Support & Follow-up" com os professores José Brás e Luís Sousa |
+
+## Convenções
+
+- Texto em português de Portugal.
+- Os ficheiros de documentação estão em Markdown, para ficarem no controlo de versões.
+- Onde não temos a informação, escrevemos `[ ]` em vez de a inventar.
+- Os commits descrevem o que foi acrescentado e porquê. A data de cada commit é a do dia em que o ficheiro foi acrescentado ao repositório; as datas das atividades estão nos registos.
+- Algumas notas e rascunhos foram feitos com apoio de IA (Claude), revistos por nós. O resumo está em [docs/registo-uso-ia.md](docs/registo-uso-ia.md).
+- Não pomos aqui dados pessoais de outras equipas nem informação confidencial da CGI.
