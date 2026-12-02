@@ -19,7 +19,8 @@ Autores: Gonçalo Oliveira (a22407799) e Francisco Graça (a22409338). Módulo: 
 | 02–08/11 | Levantamento de requisitos (início) | Reunião de trabalho com a CGI (05/11, com o orientador); prioridade até 13/12 definida; requisitos FR/US organizados; equipas ORBIT identificadas |
 | 09–15/11 | Levantamento de requisitos | Reunião ORBIT de 10/11 cancelada e substituída pelo email da CGI; contactos das equipas registados; registo semanal criado |
 | 16–22/11 | Início do relatório | Reunião de acompanhamento com a CGI (19/11); regras para contactar as outras equipas; meeting notes enviadas |
-| 23–29/11 (em curso) | Organização e relatório | Notion montado com o template da CGI (tarefas até 13/12, riscos, dependências, reuniões); email à CGI com as dúvidas em aberto; sessão "Support & Follow-up" de 27/11 com os professores; repositório criado em ORBIT-TFC |
+| 23–29/11 | Organização e relatório | Notion montado com o template da CGI (tarefas até 13/12, riscos, dependências, reuniões); email à CGI com as dúvidas em aberto; sessão "Support & Follow-up" de 27/11 com os professores; repositório criado em ORBIT-TFC; emails de alinhamento às cinco equipas de que dependemos (27/11) e primeiras respostas (NBQ, Backend); relatório preliminar enviado ao orientador (29/11), com feedback muito positivo |
+| 30/11–06/12 (em curso) | Alinhamento com as outras equipas e relatório | As cinco equipas de que dependemos responderam (Risk, Knowledge e Avaliação de IA entre 30/11 e 01/12); relatório atualizado com as respostas e o feedback do orientador; reunião de integração da CGI (02/12) |
 
 ---
 
@@ -123,8 +124,8 @@ Início de novembro (datas exatas `[ ]`, até 04/11): criação do quadro Trello
 
 ---
 
-## Semana 23–29/11/2026 (em curso)
-**Resumo (até 27/11):** organização do trabalho no Notion, plano do relatório por capítulo, envio das dúvidas em aberto à CGI, sessão de 27/11 com os professores e criação deste repositório.
+## Semana 23–29/11/2026
+**Resumo:** organização do trabalho no Notion, plano do relatório por capítulo, envio das dúvidas em aberto à CGI, sessão de 27/11 com os professores, criação deste repositório, emails de alinhamento às cinco equipas de que dependemos, primeiras respostas e envio de uma versão preliminar do relatório ao orientador, com feedback.
 
 | Data | Atividade | Quem | Evidência |
 |---|---|---|---|
@@ -142,6 +143,16 @@ Início de novembro (datas exatas `[ ]`, até 04/11): criação do quadro Trello
 | 27/11, 16:00–19:00 | **Sessão "TFC ULHT - Support & Follow-up" com os professores José Brás e Luís Sousa.** Método de cálculo para o FTE (ainda sem decisão da CGI; o professor vai enviar documentação sobre algoritmos); tamanho do relatório (50 a 55 páginas, detalhe dos requisitos em anexo); marcos no cronograma; perguntas do Gonçalo sobre o relatório e respostas às dúvidas do email de 23/11 (repositório em ORBIT-TFC, ambientes Local, DEV e TEST, sem dados históricos, "assessments" aponta para o grupo de avaliação de IA, só se codifica no ambiente da CGI); regra de prova de atividade no Git | Gonçalo | [Notas da sessão](reunioes/2026-11-27-support-follow-up.md) |
 | 27/11 | Registo do que foi respondido e do que ficou por perguntar; rascunho de email ao professor a pedir a documentação sobre os algoritmos; atualização das decisões, dependências e requisitos | Gonçalo (com IA) | [Notas da sessão](reunioes/2026-11-27-support-follow-up.md), [decisoes.md](decisoes.md) |
 | 27/11 | **Criação do repositório Orbit-Sizing-TFC na organização ORBIT-TFC** e primeiro envio da documentação do trabalho feito (registos, reuniões, decisões, dependências, requisitos) | Gonçalo (com IA) | Este repositório |
+| 27/11 | **Emails de alinhamento de dependências** às equipas Backend, Risk, NBQ, Knowledge e Avaliação de IA: o que identificámos como dependência com cada uma, perguntas por equipa, resposta pedida até 02/12 e chamada de 20 a 30 minutos se for preciso. Rascunhos feitos com IA, revistos e enviados pelo Gonçalo | Gonçalo (com IA nos rascunhos) | Emails enviados a 27/11 |
+| 27/11 | Email ao professor José Brás a relembrar a documentação sobre algoritmos | Gonçalo (com IA no rascunho) | Email enviado a 27/11 |
+| 28/11 | **Resposta do NBQ** ao email de dependências: prefere receber de nós a lista das unidades de informação do Sizing; fluxo Backend → NBQ → Backend, sem chamada direta. Resposta nossa enviada no mesmo dia | Gonçalo (com IA no rascunho) | Emails de 28/11 |
+| 28/11 | **Email do orientador** com os pedidos para o relatório: usar a página de fundamentos matemáticos do GitBook como ponto de partida, complementar com fontes originais, justificar o método por tipo de atividade AMS e acrescentar as referências indicadas | José Brás | Email de 28/11 |
+| 28/11 | **Relatório da 1.ª intercalar:** primeira versão completa, em LaTeX (Overleaf), seguida de revisão independente feita com outra instância de IA e de correções; repartição dos capítulos entre os dois autores | Grupo (com IA) | Relatório em preparação (fora deste repositório) |
+| 29/11 | **Email à coordenação de TFC** a perguntar se o vídeo de 2 minutos da 1.ª entrega é obrigatório quando ainda não há código nem resultados (resposta pedida até 04/12) | Gonçalo | Email enviado a 29/11 |
+| 29/11 | **Respostas do Backend** (duas): contrato por módulo, operações longas com estado próprio, identificador de pedido e formato de erro, fluxo do Risk via Backend por omissão. Respondemos com quatro perguntas de confirmação | Gonçalo / Backend | Emails de 29/11 |
+| 29/11 | **Relatório preliminar enviado ao orientador** para feedback (estrutura, hipóteses, opções de método, planeamento) | Francisco | Email enviado a 29/11 |
+| 29/11 | **Feedback do orientador:** apreciação muito positiva; correções de modelação e de organização, a fazer de forma progressiva e sem reformular o relatório; coorientador em Cc de tudo. Agradecimento enviado aos dois orientadores | José Brás / Gonçalo | Emails de 29/11 |
+| 29/11 | Relatório atualizado com as correções principais: casos de uso com atores e relações `include`/`extend`, user stories agrupadas em épico e *features*, modelo de dados com atributos e cardinalidades, diagrama de classes conceptual | Grupo (com IA) | Relatório em preparação |
 
 **Decisões (dos professores, 27/11):**
 - Método de cálculo no relatório: opções, critérios de escolha e opção provisória, com a indicação de que falta afinar, justificados academicamente.
@@ -154,6 +165,40 @@ Início de novembro (datas exatas `[ ]`, até 04/11): criação do quadro Trello
 - Só se codifica no ambiente da CGI, por privacidade de dados.
 - Prova de atividade no Git: commit com as datas das reuniões e das atividades, com print do email ou markdown.
 
-**Dependências identificadas ou atualizadas:** o Talent só se faz para o ano (dito a 27/11, por confirmar com a CGI por escrito). "Assessments" aponta para o grupo de Avaliação de IA e guardrails. Ligação ao Risk: ferramentas e competências raras aumentam o risco de não conseguir os recursos. Backend, Risk, NBQ, Knowledge e Avaliação de IA continuam por contactar.
-**Bloqueios e questões pendentes:** emails às outras equipas ainda por enviar; formato do relatório e repartição das tarefas por decidir; sem resposta: âmbito (operação ou também transição e onboarding), o que mostrar no vídeo de 2 minutos sem código, quando recebemos acessos ao ambiente da CGI; por perguntar: Anexo A ou B, como o orientador valida o relatório, confidencialidade e uso de IA com dados da CGI; fork do repositório na organização do DEISI.
-**Próximos passos:** enviar o email ao José Brás (documentação sobre os algoritmos); confirmar o Talent com a CGI; contactar Backend, Risk, NBQ, Knowledge e Avaliação de IA; começar o relatório (capítulos 4 e 7 primeiro), com tom de investigação e sem promessas; enviar o relatório ao orientador até 04/12; preparar a apresentação de 09/12.
+**Decisões e orientações de 28 e 29/11:**
+- Método de cálculo: sem algoritmo imposto; justificar o método mais adequado por tipo de atividade AMS, a partir da página de fundamentos do GitBook e das fontes originais (orientador, 28/11).
+- Backend: contrato conceptual com `serviceId` e `drivers`; resposta síncrona se rápida e 202 com identificador se longa; `X-Request-Id`; Risk via Backend por omissão (29/11). Modo e formato de erro por validar com a CGI.
+- NBQ: enviamos a lista das unidades de informação do Sizing; fluxo Backend → NBQ → Backend (28/11).
+- Orientação: coorientador em Cc de tudo; aplicar só as correções principais do feedback, sem reformular o relatório (29/11).
+
+**Dependências identificadas ou atualizadas:** o Talent só se faz para o ano (dito a 27/11, por confirmar com a CGI por escrito). "Assessments" aponta para o grupo de Avaliação de IA e guardrails. Backend e NBQ responderam; Risk, Knowledge e Avaliação de IA foram contactados e responderam na semana seguinte.
+**Bloqueios e questões pendentes:** sem resposta: âmbito (operação ou também transição e onboarding), o que mostrar no vídeo de 2 minutos sem código (pergunta enviada à coordenação de TFC a 29/11) e quando recebemos acessos ao ambiente da CGI; por perguntar: Anexo A ou B, confidencialidade e uso de IA com dados da CGI e fork do repositório na organização do DEISI.
+**Próximos passos:** aplicar o feedback do orientador; esperar as respostas das outras equipas; enviar o relatório completo ao orientador até 04/12; preparar a apresentação de 09/12.
+
+---
+
+## Semana 30/11–06/12/2026 (em curso)
+**Resumo (até 02/12):** as cinco equipas de que dependemos responderam; o relatório foi atualizado com as respostas; reunião de integração da CGI a 02/12; repositório e Notion atualizados.
+
+| Data | Atividade | Quem | Evidência |
+|---|---|---|---|
+| 30/11 | **Pedido do Frontend** sobre o painel de dimensionamento (RF09): se o motor devolve explicação e pressupostos e o que o painel deve mostrar. Respondemos com o que o Sizing garante em dados estruturados (pressupostos, fatores, confiança, versões) e o que é opcional (explicação em linguagem natural) | Gonçalo (com IA no rascunho) | Email enviado a 30/11 |
+| 30/11 | **Resposta do Risk:** produz o valor de cada risco individual (probabilidade e impacto) e um score geral em cinco dimensões; os dados chegam via Backend; ainda sem formato nem exemplo; o âmbito está a ser discutido com a CGI. Respondemos com três perguntas (escala, tipos de aplicação, exemplo provisório) | Gonçalo (com IA no rascunho) | Emails de 30/11 |
+| 01/12 | **Resposta do Knowledge:** pontuação de maturidade documental por serviço (0 a 100) com três dimensões; prefere que chegue via Backend; sem data de entrega nem contrato fechado. Respondemos com duas perguntas e informámos o Backend, com a proposta de tratar um serviço não avaliado como dado ausente, nunca como zero | Gonçalo (com IA nos rascunhos) | Emails de 01/12 |
+| 01/12 | **Resposta da Avaliação de IA:** só avalia a explicação, não o cálculo; precisa por execução do input, do texto, das fontes, do modelo e da versão do prompt. Respondemos com a proposta de guardar esses dados por execução e uma pergunta sobre o momento da avaliação | Gonçalo (com IA no rascunho) | Email enviado a 01/12 |
+| 01/12 | Relatório atualizado com as respostas do Risk, do Knowledge e da Avaliação de IA (tabela de dependências, requisitos e planeamento) | Grupo (com IA) | Relatório em preparação |
+| 01/12 | Notion e Trello atualizados com as respostas das equipas, as decisões, os riscos e as tarefas | Gonçalo (com IA) | Notion e Trello |
+| 01/12 | **Resposta do NBQ** (à noite) à nossa pergunta sobre dados em falta: um dado está em falta quando se aplica ao serviço e ainda não há valor conhecido; zero é valor conhecido; um valor dado antes mantém-se. Mantemos "ausente, nunca zero" | NBQ / grupo | Email do NBQ, 01/12 |
+| 02/12 | Relatório atualizado com a resposta do NBQ | Grupo (com IA) | Relatório em preparação |
+| 02/12, 15:30–16:00 | **Reunião de integração ORBIT** (CGI, orientação e todas as equipas). Informativa: cadência de reuniões em janeiro, documento de dependências de todos os grupos, contratos CGI e canais de comunicação | Gonçalo | [Notas da reunião](reunioes/2026-12-02-reuniao-integracao.md) |
+| 02/12 | Atualização deste repositório com o que se fez desde 27/11 (registo semanal, decisões, dependências, requisitos, calendário, reunião de 02/12) | Gonçalo (com IA) | Commits de 02/12 |
+
+**Decisões:**
+- Knowledge: o resumo de maturidade chega via Backend (a confirmar); serviço não avaliado tratado como ausente, nunca como zero (01/12).
+- Avaliação de IA: só avalia a explicação; vamos guardar por execução os dados de que precisa (proposta nossa, 01/12).
+- Referências: sem ferramenta de gestão por agora (01/12).
+- CGI (02/12): sem dailies a partir de janeiro; weeklies em algumas equipas; "integração" no assunto das reuniões de integração; canais informais até haver código, depois Teams CGI.
+
+**Dependências identificadas ou atualizadas:** as cinco equipas responderam; nenhuma tem contrato ou mock fechado. A CGI pediu (02/12) um documento com as dependências de todos os grupos; o Excel do NBQ pode ser adaptado.
+**Bloqueios e questões pendentes:** modo síncrono ou assíncrono e formato de erro do contrato com o Backend, por validar com a CGI; caminho da maturidade documental e dos dados da explicação; âmbito do Risk (recursos humanos); confirmação da saída do Talent; vídeo da 1.ª entrega; data dos acessos ao ambiente da CGI; formato e prazo do documento de dependências.
+**Próximos passos:** assinatura dos contratos CGI (03/12); enviar o relatório completo ao orientador até 04/12; reunião de acompanhamento com a CGI (~04/12, por confirmar); validar com a CGI a lista de chaves dos `drivers` antes de a enviar ao NBQ; preparar a apresentação de 09/12; entregar a 13/12.
