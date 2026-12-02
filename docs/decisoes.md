@@ -57,6 +57,7 @@ Regra de trabalho: o que fizermos sobre stack, contrato da API e ambiente é pro
 | 02/12/2026 | **Reuniões de integração entre grupos** levam "integração" no assunto. | CGI | Reunião 02/12 |
 | 02/12/2026 | **Canais de comunicação:** até haver código, canais informais; a partir de janeiro, Teams CGI; com código, só canais oficiais. | CGI | Reunião 02/12 |
 | 02/12/2026 | **Documento de dependências de todos os grupos**, pedido pela CGI; o Excel de unidades de informação do NBQ pode ser adaptado para isso. | CGI / NBQ | Reunião 02/12 |
+| 02/12/2026 | **Frontend:** o painel de dimensionamento (RF09) mostra sempre pressupostos, fatores, confiança, versão do modelo e da configuração e identificador do pedido, sem recalcular valores; a explicação em linguagem natural é opcional; "não fornecido" e nunca zero; cenários lado a lado, identificados como simulações; estado da operação se o cálculo for assíncrono. Não pedem campos adicionais e esperam que o contrato com o Backend estabilize. | Frontend | Email de 02/12 |
 
 ## Pendentes (por decidir)
 - Fluxo do Risk: via Backend por omissão (Backend e Risk de acordo); falta a CGI validar. Âmbito do Risk (riscos além da aplicação, incluindo recursos humanos): o Risk ainda o está a discutir com a CGI.

@@ -190,6 +190,7 @@ Início de novembro (datas exatas `[ ]`, até 04/11): criação do quadro Trello
 | 01/12 | Notion e Trello atualizados com as respostas das equipas, as decisões, os riscos e as tarefas | Gonçalo (com IA) | Notion e Trello |
 | 01/12 | **Resposta do NBQ** (à noite) à nossa pergunta sobre dados em falta: um dado está em falta quando se aplica ao serviço e ainda não há valor conhecido; zero é valor conhecido; um valor dado antes mantém-se. Mantemos "ausente, nunca zero" | NBQ / grupo | Email do NBQ, 01/12 |
 | 02/12 | Relatório atualizado com a resposta do NBQ | Grupo (com IA) | Relatório em preparação |
+| 02/12 | **Resposta do Frontend** à nossa resposta de 30/11: está tudo alinhado com o que previam para o painel de dimensionamento (RF09) e não pedem campos adicionais; esperam que o contrato com o Backend estabilize para avançar com a integração. Registámos a resposta nas dependências e nas decisões | Gonçalo (com IA na leitura e no registo) | Email recebido a 02/12 |
 | 02/12, 15:30–16:00 | **Reunião de integração ORBIT** (CGI, orientação e todas as equipas). Informativa: cadência de reuniões em janeiro, documento de dependências de todos os grupos, contratos CGI e canais de comunicação | Gonçalo | [Notas da reunião](reunioes/2026-12-02-reuniao-integracao.md) |
 | 02/12 | Atualização deste repositório com o que se fez desde 27/11 (registo semanal, decisões, dependências, requisitos, calendário, reunião de 02/12) | Gonçalo (com IA) | Commits de 02/12 |
 
@@ -199,6 +200,6 @@ Início de novembro (datas exatas `[ ]`, até 04/11): criação do quadro Trello
 - Referências: sem ferramenta de gestão por agora (01/12).
 - CGI (02/12): sem dailies a partir de janeiro; weeklies em algumas equipas; "integração" no assunto das reuniões de integração; canais informais até haver código, depois Teams CGI.
 
-**Dependências identificadas ou atualizadas:** as cinco equipas responderam; nenhuma tem contrato ou mock fechado. A CGI pediu (02/12) um documento com as dependências de todos os grupos; o Excel do NBQ pode ser adaptado.
+**Dependências identificadas ou atualizadas:** as cinco equipas responderam; nenhuma tem contrato ou mock fechado. O Frontend confirmou (02/12) o alinhamento do painel (RF09) e espera pelo contrato com o Backend. A CGI pediu (02/12) um documento com as dependências de todos os grupos; o Excel do NBQ pode ser adaptado.
 **Bloqueios e questões pendentes:** modo síncrono ou assíncrono e formato de erro do contrato com o Backend, por validar com a CGI; caminho da maturidade documental e dos dados da explicação; âmbito do Risk (recursos humanos); confirmação da saída do Talent; vídeo da 1.ª entrega; data dos acessos ao ambiente da CGI; formato e prazo do documento de dependências.
 **Próximos passos:** assinatura dos contratos CGI (03/12); enviar o relatório completo ao orientador até 04/12; reunião de acompanhamento com a CGI (~04/12, por confirmar); validar com a CGI a lista de chaves dos `drivers` antes de a enviar ao NBQ; preparar a apresentação de 09/12; entregar a 13/12.
