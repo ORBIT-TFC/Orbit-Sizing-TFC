@@ -192,6 +192,7 @@ Início de novembro (datas exatas `[ ]`, até 04/11): criação do quadro Trello
 | 02/12 | Relatório atualizado com a resposta do NBQ | Grupo (com IA) | Relatório em preparação |
 | 02/12 | **Resposta do Frontend** à nossa resposta de 30/11: está tudo alinhado com o que previam para o painel de dimensionamento (RF09) e não pedem campos adicionais; esperam que o contrato com o Backend estabilize para avançar com a integração. Registámos a resposta nas dependências e nas decisões | Gonçalo (com IA na leitura e no registo) | Email recebido a 02/12 |
 | 02/12, 15:30–16:00 | **Reunião de integração ORBIT** (CGI, orientação e todas as equipas). Informativa: cadência de reuniões em janeiro, documento de dependências de todos os grupos, contratos CGI e canais de comunicação | Gonçalo | [Notas da reunião](reunioes/2026-12-02-reuniao-integracao.md) |
+| 02/12, 17:18 (hora agendada) | **Envio das meeting notes** da reunião de integração à CGI (Mariana Sousa, com os restantes da CGI, a orientação e o Francisco em Cc), com o assunto "ORBIT – Intelligent Sizing & Team Recommendation Engine – Reunião de 02/12/2026" | Gonçalo | Email agendado no Gmail para as 17:18 |
 | 02/12 | Atualização deste repositório com o que se fez desde 27/11 (registo semanal, decisões, dependências, requisitos, calendário, reunião de 02/12) | Gonçalo (com IA) | Commits de 02/12 |
 
 **Decisões:**
