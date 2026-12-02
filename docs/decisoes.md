@@ -41,19 +41,39 @@ Regra de trabalho: o que fizermos sobre stack, contrato da API e ambiente é pro
 | 27/11/2026 | **Tamanho e anexos do relatório:** limite à volta de 50 a 55 páginas. No capítulo de requisitos entram só os mais importantes e o detalhe (critérios de aceitação, pré e pós-condições) vai para anexo. | José Brás (com Luís Sousa) | Sessão 27/11 |
 | 27/11/2026 | **Cronograma:** pré-preencher os marcos principais; até à 1.ª entrega mostrar as tarefas de levantamento de requisitos e preparação; depois decompor em user stories. | José Brás (com Luís Sousa) | Sessão 27/11 |
 | 27/11/2026 | **Email ao José Brás** (o Gonçalo envia) a relembrar que partilhe a documentação sobre os algoritmos. | Gonçalo | Sessão 27/11 |
+| 23/11/2026 | **Formato do relatório:** LaTeX no Overleaf (referências IEEE, índices automáticos, histórico de quem escreveu o quê). | Gonçalo | Conversa, 23/11 |
+| 28/11/2026 | **NBQ:** prefere receber de nós a lista das unidades de informação do Sizing (as chaves dos `drivers`). Fluxo Backend → NBQ → Backend, sem chamada direta entre NBQ e Sizing. | NBQ / grupo | Resposta do NBQ, 28/11 |
+| 28/11/2026 | **Método de cálculo por tipo de atividade AMS:** não há algoritmo imposto. Usar a página de fundamentos matemáticos do GitBook como ponto de partida, complementar com as fontes originais, justificar o método mais adequado por tipo de atividade e acrescentar à bibliografia as referências indicadas pelo orientador. | José Brás | Email do orientador, 28/11 |
+| 28/11/2026 | **Repartição de tarefas (por agora):** Francisco nos capítulos 1 a 3 e no anexo de validação; Gonçalo nos capítulos 4 e 5 e no anexo de requisitos; os dois nos capítulos 7 e 9 e no Anexo C, com revisão cruzada. | Grupo | Relatório, secção 7.4 |
+| 29/11/2026 | **Backend:** contrato conceptual `POST /api/v1/sizing/evaluate` com `serviceId` e `drivers` (pares chave–valor). O Sizing é dono do estado das suas operações: resposta síncrona se o cálculo for rápido e 202 com identificador e endereço de estado se for longo; `X-Request-Id` no cabeçalho e `errorCode` + `requestId` nos erros. Modo e formato de erro **por validar com a CGI**. | Backend (com o grupo) | Respostas do Backend, 29/11 |
+| 29/11/2026 | **Risk via Backend por omissão:** o Backend envia os indicadores de risco no pedido ao Sizing; chamada direta ao Risk só como exceção; nunca acesso à base de dados do Risk. Confirmado pelo Risk a 30/11. | Backend / Risk | Respostas de 29/11 e 30/11 |
+| 29/11/2026 | **Coorientador em Cc:** o Luís F. Sousa vai em simultâneo com o orientador em tudo o que é para a orientação. | Orientação | Feedback do orientador, 29/11 |
+| 29/11/2026 | **Feedback do orientador ao relatório preliminar:** apreciação muito positiva; aplicar só as correções principais (modelação e organização) e o resto de forma progressiva, sem reformular o relatório. A análise económica passa a texto simples, sem fórmulas. | José Brás / grupo | Email do orientador, 29/11 |
+| 01/12/2026 | **Knowledge:** o resumo de maturidade documental deve chegar ao Sizing via Backend (a confirmar com o Backend e a CGI). Um serviço não avaliado é tratado como dado ausente, nunca como zero (proposta nossa). | Knowledge / grupo | Resposta do Knowledge, 01/12 |
+| 01/12/2026 | **Avaliação de IA:** só avalia a explicação, não o cálculo (determinístico). Vamos prever guardar, por execução da explicação, o input, o texto, a referência ao resultado usado, o modelo, a versão do prompt e um identificador (proposta nossa, por validar com o Backend e a CGI). | Avaliação de IA / grupo | Resposta de 01/12 |
+| 01/12/2026 | **NBQ, dados em falta:** um dado está em falta quando se aplica ao serviço e ainda não há valor conhecido; zero é valor conhecido; um valor dado antes mantém-se; o NBQ envia ao Backend só os valores que mudaram. Mantemos "ausente, nunca zero". Formato por acordar com o Backend. | NBQ / grupo | Resposta do NBQ, 01/12 |
+| 01/12/2026 | **Referências bibliográficas:** avançar sem ferramenta de gestão de referências por agora; rever depois da 1.ª entrega. | Grupo | Conversa, 01/12 |
+| 02/12/2026 | **Cadência a partir de janeiro:** sem dailies; weeklies em algumas equipas (talvez duas por semana); reunião conjunta, formato a definir pela CGI. | CGI (Mariana Sousa) | [Reunião 02/12](reunioes/2026-12-02-reuniao-integracao.md) |
+| 02/12/2026 | **Reuniões de integração entre grupos** levam "integração" no assunto. | CGI | Reunião 02/12 |
+| 02/12/2026 | **Canais de comunicação:** até haver código, canais informais; a partir de janeiro, Teams CGI; com código, só canais oficiais. | CGI | Reunião 02/12 |
+| 02/12/2026 | **Documento de dependências de todos os grupos**, pedido pela CGI; o Excel de unidades de informação do NBQ pode ser adaptado para isso. | CGI / NBQ | Reunião 02/12 |
 
 ## Pendentes (por decidir)
-- Fluxo do Risk: direto ou via Backend (proposta nossa; contactar Backend e Risk).
+- Fluxo do Risk: via Backend por omissão (Backend e Risk de acordo); falta a CGI validar. Âmbito do Risk (riscos além da aplicação, incluindo recursos humanos): o Risk ainda o está a discutir com a CGI.
+- Caminho da maturidade documental (Knowledge) via Backend: a confirmar com o Backend e a CGI; e não enviar valor por defeito quando o serviço não está avaliado.
+- Caminho dos dados da explicação para a Avaliação de IA (API direta ou via Backend) e campos guardados por execução: a validar com o Backend e a CGI.
+- Lista de chaves dos `drivers` (unidades de informação): proposta provisória nossa; a validar com a CGI antes de a enviar ao NBQ, com o Backend em cópia.
+- Documento de dependências de todos os grupos: formato, local e prazo por definir (pedido da CGI a 02/12).
+- Saída do Talent: a confirmar com a CGI por escrito.
 - Base de dados: manter PostgreSQL do starter kit ou usar outra solução mais leve.
 - Método de cálculo: fórmulas, estatística ou ML. O formato no relatório está decidido (opções, critérios e opção provisória); falta escolher a opção provisória. O José Brás vai enviar documentação sobre algoritmos.
-- Contrato síncrono ou assíncrono (`/api/v1/sizing/evaluate`) e quem aprova alterações.
+- Contrato síncrono ou assíncrono (`/api/v1/sizing/evaluate`), formato de erro e identificador de correlação (`X-Request-Id`, `requestId`): a validar com a CGI; e quem aprova alterações.
 - Fork do repositório na organização do DEISI. O repositório principal fica em ORBIT-TFC; o regulamento exige commits regulares desde o início.
-- Repartição de tarefas entre Gonçalo e Francisco (avaliação individual), incluindo quem envia os emails e as meeting notes às outras equipas.
+- Repartição de tarefas entre Gonçalo e Francisco (avaliação individual): aceite por agora para o relatório (ver tabela); falta preencher os responsáveis no Notion e combinar quem envia os emails e as meeting notes às outras equipas.
 - Âmbito: só operação ou também transição e onboarding.
-- Vídeo de 2 minutos da 1.ª entrega sem código: o que mostrar e onde alojar.
+- Vídeo de 2 minutos da 1.ª entrega sem código: o que mostrar e onde alojar. Perguntámos à coordenação de TFC a 29/11; sem resposta até 02/12.
 - Quando recebemos acessos e computadores no ambiente da CGI.
 - Estrutura do relatório: Anexo A (Desenvolvimento) ou B (Ciência de Dados), e se o cap. 6 (testes) fica para a 2.ª entrega.
-- Validação do relatório pelo orientador: como e quando (envio até 04/12).
+- Relatório: versão preliminar enviada ao orientador a 29/11, com feedback; falta combinar quando enviar a versão atualizada (antes da entrega de 13/12, aos dois orientadores em simultâneo).
 - Confidencialidade e uso de IA: o que da CGI pode ir para o relatório, o vídeo público e ferramentas de IA.
-- Formato do relatório: LaTeX no Overleaf (preferido pelo regulamento) ou LibreOffice com o modelo do Moodle.
 - Formato das nossas meeting notes: acrescentar as secções "Dependências identificadas ou atualizadas" e "Bloqueios e questões pendentes", pedidas no email da Mariana.
