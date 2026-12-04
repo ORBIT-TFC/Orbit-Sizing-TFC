@@ -12,9 +12,9 @@ Trabalho Final de Curso 2026/27, Engenharia Informática, Universidade Lusófona
 | Orientação | José Brás (com Luís Sousa), Universidade Lusófona e CGI |
 | Gestão do trabalho | Notion (página "Orbit Sizing TFC"), como decidido com a CGI |
 
-## Estado atual (02/12/2026)
+## Estado atual (04/12/2026)
 
-Estamos na fase de **levantamento de requisitos e fecho do relatório da 1.ª entrega intercalar** (entrega até 13/12/2026). Já enviámos uma versão preliminar ao orientador (29/11) e estamos a aplicar o feedback que recebemos. Contactámos as equipas de que dependemos (Backend, Risk, NBQ, Knowledge e Avaliação de IA) e as cinco responderam; ainda não há contratos fechados entre módulos, por isso o que escrevemos sobre elas é pressuposto, assinalado como provisório. Ainda **não há código**: só se pode codificar no ambiente da CGI, por razões de privacidade de dados, e ainda não temos computadores nem acessos a esse ambiente. Quando os tivermos, o código fica neste repositório.
+Estamos na fase de **levantamento de requisitos e fecho do relatório da 1.ª entrega intercalar** (entrega até 13/12/2026). Já enviámos uma versão preliminar ao orientador (29/11) e estamos a aplicar o feedback que recebemos. Contactámos as equipas de que dependemos (Backend, Risk, NBQ, Knowledge e Avaliação de IA) e as cinco responderam; ainda não há contratos fechados entre módulos, por isso o que escrevemos sobre elas é pressuposto, assinalado como provisório. A 03/12 reunimos com a CGI: ficou decidido que um dado em falta não é representado por zero e vamos apresentar propostas para os campos do pedido e da resposta, os dados em falta, a stack e a base de dados. Ainda **não há código**: só se pode codificar no ambiente da CGI, por razões de privacidade de dados, e ainda não temos computadores nem acessos a esse ambiente. Quando os tivermos, o código fica neste repositório.
 
 Este repositório reúne, para já, o registo do trabalho feito:
 
@@ -37,6 +37,7 @@ Este repositório reúne, para já, o registo do trabalho feito:
 | 19/11/2026 | Reunião de acompanhamento com a CGI |
 | 27/11/2026 | Sessão "TFC ULHT - Support & Follow-up" com os professores José Brás e Luís Sousa |
 | 02/12/2026 | Reunião de integração ORBIT, com a CGI, a orientação e todas as equipas |
+| 03/12/2026 | Reunião com a CGI (alinhamentos com as outras equipas e perguntas técnicas) |
 
 ## Convenções
 

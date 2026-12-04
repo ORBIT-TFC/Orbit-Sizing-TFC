@@ -58,12 +58,17 @@ Regra de trabalho: o que fizermos sobre stack, contrato da API e ambiente é pro
 | 02/12/2026 | **Canais de comunicação:** até haver código, canais informais; a partir de janeiro, Teams CGI; com código, só canais oficiais. | CGI | Reunião 02/12 |
 | 02/12/2026 | **Documento de dependências de todos os grupos**, pedido pela CGI; o Excel de unidades de informação do NBQ pode ser adaptado para isso. | CGI / NBQ | Reunião 02/12 |
 | 02/12/2026 | **Frontend:** o painel de dimensionamento (RF09) mostra sempre pressupostos, fatores, confiança, versão do modelo e da configuração e identificador do pedido, sem recalcular valores; a explicação em linguagem natural é opcional; "não fornecido" e nunca zero; cenários lado a lado, identificados como simulações; estado da operação se o cálculo for assíncrono. Não pedem campos adicionais e esperam que o contrato com o Backend estabilize. | Frontend | Email de 02/12 |
+| 03/12/2026 | **Um dado em falta não é representado por zero**, para não se confundir com um valor real. | Grupo (a CGI concordou) | [Reunião 03/12](reunioes/2026-12-03-reuniao-cgi.md) |
+| 03/12/2026 | **Assinatura do contrato CGI remarcada** para 04/12, nos escritórios da CGI. | CGI | Reunião 03/12 |
 
 ## Pendentes (por decidir)
 - Fluxo do Risk: via Backend por omissão (Backend e Risk de acordo); falta a CGI validar. Âmbito do Risk (riscos além da aplicação, incluindo recursos humanos): o Risk ainda o está a discutir com a CGI.
 - Caminho da maturidade documental (Knowledge) via Backend: a confirmar com o Backend e a CGI; e não enviar valor por defeito quando o serviço não está avaliado.
 - Caminho dos dados da explicação para a Avaliação de IA (API direta ou via Backend) e campos guardados por execução: a validar com o Backend e a CGI.
-- Lista de chaves dos `drivers` (unidades de informação): proposta provisória nossa; a validar com a CGI antes de a enviar ao NBQ, com o Backend em cópia.
+- Lista de chaves dos `drivers` (unidades de informação): primeira versão provisória enviada ao NBQ a 03/12, com o Backend em cópia; falta validar com a CGI.
+- Campos do pedido e da resposta do Sizing, e se o pedido leva a informação completa ou identificadores: a definir com as equipas e apresentar à CGI.
+- Como representar um dado em falta e um dado que não se aplica: vamos comparar as opções e apresentar uma.
+- Campos do Risk a incluir no pedido ao Sizing: o Risk enviou um exemplo provisório a 03/12 e pede que digamos quais usamos.
 - Documento de dependências de todos os grupos: formato, local e prazo por definir (pedido da CGI a 02/12).
 - Saída do Talent: a confirmar com a CGI por escrito.
 - Base de dados: manter PostgreSQL do starter kit ou usar outra solução mais leve.
