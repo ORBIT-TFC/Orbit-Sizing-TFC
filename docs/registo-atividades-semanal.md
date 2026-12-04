@@ -178,7 +178,7 @@ Início de novembro (datas exatas `[ ]`, até 04/11): criação do quadro Trello
 ---
 
 ## Semana 30/11–06/12/2026 (em curso)
-**Resumo (até 02/12):** as cinco equipas de que dependemos responderam; o relatório foi atualizado com as respostas; reunião de integração da CGI a 02/12; repositório e Notion atualizados.
+**Resumo (até 04/12):** as cinco equipas de que dependemos responderam; o relatório foi atualizado com as respostas; reunião de integração da CGI a 02/12 e reunião com a CGI a 03/12; lista de informação enviada ao NBQ; segunda resposta do Risk; repositório e Notion atualizados.
 
 | Data | Atividade | Quem | Evidência |
 |---|---|---|---|
@@ -194,13 +194,19 @@ Início de novembro (datas exatas `[ ]`, até 04/11): criação do quadro Trello
 | 02/12, 15:30–16:00 | **Reunião de integração ORBIT** (CGI, orientação e todas as equipas). Informativa: cadência de reuniões em janeiro, documento de dependências de todos os grupos, contratos CGI e canais de comunicação | Gonçalo | [Notas da reunião](reunioes/2026-12-02-reuniao-integracao.md) |
 | 02/12, 17:18 (hora agendada) | **Envio das meeting notes** da reunião de integração à CGI (Mariana Sousa, com os restantes da CGI, a orientação e o Francisco em Cc), com o assunto "ORBIT – Intelligent Sizing & Team Recommendation Engine – Reunião de 02/12/2026" | Gonçalo | Email agendado no Gmail para as 17:18 |
 | 02/12 | Atualização deste repositório com o que se fez desde 27/11 (registo semanal, decisões, dependências, requisitos, calendário, reunião de 02/12) | Gonçalo (com IA) | Commits de 02/12 |
+| 03/12, 12:00–12:30 | **Reunião com a CGI:** apresentámos os alinhamentos com as outras equipas e fizemos as perguntas técnicas (modo de resposta, caminho dos dados, dados em falta, stack e base de dados) | Gonçalo e Francisco (com IA na preparação) | [Notas da reunião](reunioes/2026-12-03-reuniao-cgi.md) |
+| 03/12 | Envio das meeting notes à CGI, com a orientação em Cc | Francisco | Email de 03/12 |
+| 03/12 | Primeira versão da lista de informação do Sizing enviada ao NBQ, com o Backend em cópia (provisória) | Gonçalo (com IA) | Email de 03/12 |
+| 03/12 | **Segunda resposta do Risk**, com um exemplo provisório para o mock | Equipa do Risk | Email de 03/12 |
+| 04/12 | Análise da resposta do Risk e atualização das dependências, do Notion e deste repositório | Gonçalo (com IA) | Commits de 04/12 |
 
 **Decisões:**
 - Knowledge: o resumo de maturidade chega via Backend (a confirmar); serviço não avaliado tratado como ausente, nunca como zero (01/12).
 - Avaliação de IA: só avalia a explicação; vamos guardar por execução os dados de que precisa (proposta nossa, 01/12).
 - Referências: sem ferramenta de gestão por agora (01/12).
+- Um dado em falta não é representado por zero (03/12).
 - CGI (02/12): sem dailies a partir de janeiro; weeklies em algumas equipas; "integração" no assunto das reuniões de integração; canais informais até haver código, depois Teams CGI.
 
 **Dependências identificadas ou atualizadas:** as cinco equipas responderam; nenhuma tem contrato ou mock fechado. O Frontend confirmou (02/12) o alinhamento do painel (RF09) e espera pelo contrato com o Backend. A CGI pediu (02/12) um documento com as dependências de todos os grupos; o Excel do NBQ pode ser adaptado.
-**Bloqueios e questões pendentes:** modo síncrono ou assíncrono e formato de erro do contrato com o Backend, por validar com a CGI; caminho da maturidade documental e dos dados da explicação; âmbito do Risk (recursos humanos); confirmação da saída do Talent; vídeo da 1.ª entrega; data dos acessos ao ambiente da CGI; formato e prazo do documento de dependências.
-**Próximos passos:** assinatura dos contratos CGI (03/12); enviar o relatório completo ao orientador até 04/12; reunião de acompanhamento com a CGI (~04/12, por confirmar); validar com a CGI a lista de chaves dos `drivers` antes de a enviar ao NBQ; preparar a apresentação de 09/12; entregar a 13/12.
+**Bloqueios e questões pendentes:** campos do pedido e da resposta; representação de um dado em falta; lista de informação por validar com a CGI; campos do Risk; modo síncrono ou assíncrono e formato de erro do contrato com o Backend, por validar com a CGI; caminho da maturidade documental e dos dados da explicação; âmbito do Risk (recursos humanos); confirmação da saída do Talent; vídeo da 1.ª entrega; data dos acessos ao ambiente da CGI; formato e prazo do documento de dependências.
+**Próximos passos:** assinatura do contrato nos escritórios da CGI (04/12); enviar o relatório ao orientador; validar com a CGI a lista de chaves dos `drivers`; responder ao Risk; definir os campos de entrada e de saída; preparar a apresentação de 09/12; entregar a 13/12; reunião de acompanhamento por volta de 17/12.
