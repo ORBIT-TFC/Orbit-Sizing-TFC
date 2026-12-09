@@ -210,3 +210,11 @@ Início de novembro (datas exatas `[ ]`, até 04/11): criação do quadro Trello
 **Dependências identificadas ou atualizadas:** as cinco equipas responderam; nenhuma tem contrato ou mock fechado. O Frontend confirmou (02/12) o alinhamento do painel (RF09) e espera pelo contrato com o Backend. A CGI pediu (02/12) um documento com as dependências de todos os grupos; o Excel do NBQ pode ser adaptado.
 **Bloqueios e questões pendentes:** campos do pedido e da resposta; representação de um dado em falta; lista de informação por validar com a CGI; campos do Risk; modo síncrono ou assíncrono e formato de erro do contrato com o Backend, por validar com a CGI; caminho da maturidade documental e dos dados da explicação; âmbito do Risk (recursos humanos); confirmação da saída do Talent; vídeo da 1.ª entrega; data dos acessos ao ambiente da CGI; formato e prazo do documento de dependências.
 **Próximos passos:** assinatura do contrato nos escritórios da CGI (04/12); enviar o relatório ao orientador; validar com a CGI a lista de chaves dos `drivers`; responder ao Risk; definir os campos de entrada e de saída; preparar a apresentação de 09/12; entregar a 13/12; reunião de acompanhamento por volta de 17/12.
+
+## Semana 07–13/12/2026 (em curso)
+
+| Data | Atividade | Quem | Evidência |
+|---|---|---|---|
+| 09/12, 18:30–19:00 | **Apresentação do TFC na Lusófona** (5 minutos por TFC): o Francisco apresentou o grupo, a CGI e o ORBIT; o Gonçalo apresentou o problema, a ideia do motor de dimensionamento e como vamos trabalhar. Guião das falas do Gonçalo revisto com IA para ficar mais curto e direto | Francisco e Gonçalo (com IA na revisão do guião) | Apresentação feita a 09/12 |
+
+**Próximos passos:** entrega da 1.ª avaliação intercalar a 13/12; reunião de acompanhamento com a CGI por volta de 17/12; submeter as avaliações às apresentações dos colegas no Moodle (mínimo de 25 por aluno).

@@ -16,7 +16,7 @@
 | 04/12/2026 | Assinatura do contrato nos escritórios da CGI | Remarcada (estava prevista para 03/12). Hora `[ ]` |
 | 04/12/2026 | Enviar o relatório da 1.ª intercalar ao orientador | Regulamento: pelo menos 1 semana antes da entrega. Versão preliminar já enviada a 29/11 |
 | 07/12/2026 | Objetivo da CGI: contratos assinados pela Lusófona e pela CGI entregues | Dito a 02/12 |
-| 09/12/2026, 18:30–19:00 | Apresentação do TFC na Lusófona (5 minutos por TFC) | Obrigatória, avaliada por pares em Moodle |
+| 09/12/2026, 18:30–19:00 | Apresentação do TFC na Lusófona (5 minutos por TFC) | Obrigatória, avaliada por pares em Moodle. Feita a 09/12 |
 | 13/12/2026 | Entrega da 1.ª avaliação intercalar | Relatório em PDF e vídeo de 2 minutos (a confirmar com a coordenação de TFC se o vídeo é obrigatório sem código) |
 | ~17/12/2026 | Próxima reunião de acompanhamento com a CGI | Daqui a cerca de duas semanas a contar de 03/12; data e hora `[ ]` |
 | Janeiro/2027 | Sem dailies; weeklies em algumas equipas e reunião conjunta; Teams CGI | Dito a 02/12. Acesso ao ambiente da CGI previsto para janeiro (por confirmar) |
