@@ -12,9 +12,9 @@ Trabalho Final de Curso 2026/27, Engenharia Informática, Universidade Lusófona
 | Orientação | José Brás (com Luís Sousa), Universidade Lusófona e CGI |
 | Gestão do trabalho | Notion (página "Orbit Sizing TFC"), como decidido com a CGI |
 
-## Estado atual (04/12/2026)
+## Estado atual (10/12/2026)
 
-Estamos na fase de **levantamento de requisitos e fecho do relatório da 1.ª entrega intercalar** (entrega até 13/12/2026). Já enviámos uma versão preliminar ao orientador (29/11) e estamos a aplicar o feedback que recebemos. Contactámos as equipas de que dependemos (Backend, Risk, NBQ, Knowledge e Avaliação de IA) e as cinco responderam; ainda não há contratos fechados entre módulos, por isso o que escrevemos sobre elas é pressuposto, assinalado como provisório. A 03/12 reunimos com a CGI: ficou decidido que um dado em falta não é representado por zero e vamos apresentar propostas para os campos do pedido e da resposta, os dados em falta, a stack e a base de dados. A apresentação de 5 minutos na Lusófona foi feita a 09/12. Ainda **não há código**: só se pode codificar no ambiente da CGI, por razões de privacidade de dados, e ainda não temos computadores nem acessos a esse ambiente. Quando os tivermos, o código fica neste repositório.
+Estamos a fechar a **1.ª entrega intercalar** (até 13/12/2026). O [vídeo da 1.ª entrega](https://youtu.be/1Ja2qTtpXfI) está feito e publicado, e o relatório já inclui o link. Enviámos o relatório à orientação a 29/11 e, com o feedback aplicado, a 04/12. Contactámos as equipas de que dependemos (Backend, Risk, NBQ, Knowledge e Avaliação de IA) e as cinco responderam; ainda não há contratos fechados entre módulos, por isso o que escrevemos sobre elas é pressuposto, assinalado como provisório. A 03/12 reunimos com a CGI: ficou decidido que um dado em falta não é representado por zero e vamos apresentar propostas para os campos do pedido e da resposta, os dados em falta, a stack e a base de dados. A apresentação de 5 minutos na Lusófona foi feita a 09/12. Ainda **não há código**: só se pode codificar no ambiente da CGI, por razões de privacidade de dados, e ainda não temos computadores nem acessos a esse ambiente. Quando os tivermos, o código fica neste repositório.
 
 Este repositório reúne, para já, o registo do trabalho feito:
 
@@ -26,6 +26,7 @@ Este repositório reúne, para já, o registo do trabalho feito:
 | Dependências com os outros módulos do ORBIT | [docs/dependencias.md](docs/dependencias.md) |
 | Requisitos do Sizing (funcionais e user stories) | [docs/requisitos-sizing.md](docs/requisitos-sizing.md) |
 | Datas e prazos | [docs/calendario.md](docs/calendario.md) |
+| Vídeo da 1.ª entrega intercalar (YouTube) | [https://youtu.be/1Ja2qTtpXfI](https://youtu.be/1Ja2qTtpXfI) |
 | Respostas do Francisco às perguntas para a próxima reunião com a CGI | [docs/respostas-perguntas-cgi-francisco.docx](docs/respostas-perguntas-cgi-francisco.docx) |
 | PowerPoint da apresentação de 09/12 | [docs/apresentacao-tfc-2026-12-09.pptx](docs/apresentacao-tfc-2026-12-09.pptx) |
 | Resumo do uso de ferramentas de IA (Anexo E do regulamento) | [docs/registo-uso-ia.md](docs/registo-uso-ia.md) |

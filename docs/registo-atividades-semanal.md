@@ -228,5 +228,7 @@ Início de novembro (datas exatas `[ ]`, até 04/11): criação do quadro Trello
 | 09/12 | PowerPoint atualizado: o coorientador, professor Luís Sousa, passa a aparecer no diapositivo da orientação | Francisco | [apresentacao-tfc-2026-12-09.pptx](apresentacao-tfc-2026-12-09.pptx) |
 | 09/12, 18:30–19:00 | **Apresentação do TFC na Lusófona** (5 minutos por TFC): o Francisco apresentou o grupo, a CGI e o ORBIT; o Gonçalo apresentou o problema, a ideia do motor de dimensionamento e como vamos trabalhar. Guião das falas do Gonçalo revisto com IA para ficar mais curto e direto | Francisco e Gonçalo (com IA na revisão do guião) | Apresentação feita a 09/12 |
 | 10/12 | Notion atualizado com o trabalho do Francisco; Trello organizado a partir do Notion; respostas e PowerPoint acrescentados a este repositório | Francisco | Commit de 10/12 |
+| 10/12 | **Vídeo da 1.ª entrega** gravado e publicado no YouTube | Gonçalo e Francisco | [Vídeo](https://youtu.be/1Ja2qTtpXfI) |
+| 10/12 | Relatório da 1.ª entrega atualizado com o link do vídeo e a declaração de uso de IA assinada pelos dois | Gonçalo e Francisco (com IA) | Relatório a entregar na plataforma |
 
 **Próximos passos:** entrega da 1.ª avaliação intercalar a 13/12; reunião de acompanhamento com a CGI por volta de 17/12; submeter as avaliações às apresentações dos colegas no Moodle (mínimo de 25 por aluno).
