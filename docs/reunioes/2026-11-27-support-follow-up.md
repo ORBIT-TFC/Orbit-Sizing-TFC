@@ -1,7 +1,7 @@
 # Sessão "TFC ULHT - Support & Follow-up" – 27/11/2026
 
 **Data e horário:** 27/11/2026, 16:00 – 19:00
-**Participantes:** professores José Brás (orientador) e Luís Sousa; alunos dos TFC do ORBIT, incluindo Gonçalo Oliveira (Orbit Sizing). Restantes participantes: `[ ]`.
+**Participantes:** professores José Brás (orientador) e Luís Sousa; alunos dos TFC do ORBIT, incluindo Gonçalo Oliveira e Francisco Graça (Orbit Sizing). Restantes participantes: `[ ]`.
 
 Registo interno feito a partir de três gravações parciais da sessão (começam a meio e a identificação de quem fala é pouco fiável). Foi o professor José Brás quem respondeu, com ajuda do Luís Sousa. Não são meeting notes para a CGI. Partes dirigidas a outras equipas não foram usadas.
 

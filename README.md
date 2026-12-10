@@ -26,6 +26,8 @@ Este repositório reúne, para já, o registo do trabalho feito:
 | Dependências com os outros módulos do ORBIT | [docs/dependencias.md](docs/dependencias.md) |
 | Requisitos do Sizing (funcionais e user stories) | [docs/requisitos-sizing.md](docs/requisitos-sizing.md) |
 | Datas e prazos | [docs/calendario.md](docs/calendario.md) |
+| Respostas do Francisco às perguntas para a próxima reunião com a CGI | [docs/respostas-perguntas-cgi-francisco.docx](docs/respostas-perguntas-cgi-francisco.docx) |
+| PowerPoint da apresentação de 09/12 | [docs/apresentacao-tfc-2026-12-09.pptx](docs/apresentacao-tfc-2026-12-09.pptx) |
 | Resumo do uso de ferramentas de IA (Anexo E do regulamento) | [docs/registo-uso-ia.md](docs/registo-uso-ia.md) |
 
 ## Reuniões registadas

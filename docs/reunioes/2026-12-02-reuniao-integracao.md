@@ -1,7 +1,7 @@
 # Reunião de integração ORBIT – 02/12/2026 (Orbit Sizing)
 
 **Data e horário:** 02/12/2026, 15:30 – 16:00
-**Participantes:** CGI (Mariana Sousa, Tiago Martins e Ana David); orientação (José Brás e Luís F. Sousa); membros de todas as equipas do projeto ORBIT, incluindo o Orbit Sizing. Nem todos os elementos das equipas estavam presentes e algumas ligações eram de várias pessoas na mesma sala, por isso a lista exata de pessoas é `[ ]`.
+**Participantes:** CGI (Mariana Sousa, Tiago Martins e Ana David); orientação (José Brás e Luís F. Sousa); membros de todas as equipas do projeto ORBIT, incluindo o Orbit Sizing (Gonçalo Oliveira e Francisco Graça). Nem todos os elementos das equipas estavam presentes e algumas ligações eram de várias pessoas na mesma sala, por isso a lista exata de pessoas é `[ ]`.
 
 Fonte: gravação parcial da reunião e resumo automático. Foi uma reunião **informativa**: a CGI deu indicações sobre a organização do trabalho; não houve ponto de situação por equipa nem perguntas técnicas. Estas são as meeting notes preparadas pelo grupo para a CGI. Nas ações usa-se "Todos" ou o nome da equipa, porque a identificação de quem fala é pouco fiável.
 
