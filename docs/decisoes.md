@@ -60,6 +60,7 @@ Regra de trabalho: o que fizermos sobre stack, contrato da API e ambiente é pro
 | 02/12/2026 | **Frontend:** o painel de dimensionamento (RF09) mostra sempre pressupostos, fatores, confiança, versão do modelo e da configuração e identificador do pedido, sem recalcular valores; a explicação em linguagem natural é opcional; "não fornecido" e nunca zero; cenários lado a lado, identificados como simulações; estado da operação se o cálculo for assíncrono. Não pedem campos adicionais e esperam que o contrato com o Backend estabilize. | Frontend | Email de 02/12 |
 | 03/12/2026 | **Um dado em falta não é representado por zero**, para não se confundir com um valor real. | Grupo (a CGI concordou) | [Reunião 03/12](reunioes/2026-12-03-reuniao-cgi.md) |
 | 03/12/2026 | **Assinatura do contrato CGI remarcada** para 04/12, nos escritórios da CGI. | CGI | Reunião 03/12 |
+| 11/12/2026 | **Sem fork na organização do DEISI**, porque temos NDA com a CGI. O repositório fica na ORBIT-TFC; mais tarde recebemos uma lista de pessoas a quem dar acesso. O NDA vai anexado à entrega e o relatório explica-o. | Professores do TFC | Indicação recebida a 11/12 |
 
 ## Pendentes (por decidir)
 - Fluxo do Risk: via Backend por omissão (Backend e Risk de acordo); falta a CGI validar. Âmbito do Risk (riscos além da aplicação, incluindo recursos humanos): o Risk ainda o está a discutir com a CGI.
@@ -74,7 +75,6 @@ Regra de trabalho: o que fizermos sobre stack, contrato da API e ambiente é pro
 - Base de dados: manter PostgreSQL do starter kit ou usar outra solução mais leve.
 - Método de cálculo: fórmulas, estatística ou ML. O formato no relatório está decidido (opções, critérios e opção provisória); falta escolher a opção provisória. O José Brás vai enviar documentação sobre algoritmos.
 - Contrato síncrono ou assíncrono (`/api/v1/sizing/evaluate`), formato de erro e identificador de correlação (`X-Request-Id`, `requestId`): a validar com a CGI; e quem aprova alterações.
-- Fork do repositório na organização do DEISI. O repositório principal fica em ORBIT-TFC; o regulamento exige commits regulares desde o início.
 - Repartição de tarefas entre Gonçalo e Francisco (avaliação individual): aceite por agora para o relatório (ver tabela); falta preencher os responsáveis no Notion e combinar quem envia os emails e as meeting notes às outras equipas.
 - Âmbito: só operação ou também transição e onboarding.
 - Vídeo de 2 minutos da 1.ª entrega sem código: o que mostrar e onde alojar. Perguntámos à coordenação de TFC a 29/11; sem resposta até 02/12.

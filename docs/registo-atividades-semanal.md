@@ -230,5 +230,6 @@ Início de novembro (datas exatas `[ ]`, até 04/11): criação do quadro Trello
 | 10/12 | Notion atualizado com o trabalho do Francisco; Trello organizado a partir do Notion; respostas e PowerPoint acrescentados a este repositório | Francisco | Commit de 10/12 |
 | 10/12 | **Vídeo da 1.ª entrega** gravado e publicado no YouTube | Gonçalo e Francisco | [Vídeo](https://youtu.be/1Ja2qTtpXfI) |
 | 10/12 | Relatório da 1.ª entrega atualizado com o link do vídeo e a declaração de uso de IA assinada pelos dois | Gonçalo e Francisco (com IA) | Relatório a entregar na plataforma |
+| 11/12 | **Indicação dos professores sobre o NDA:** como temos NDA com a CGI, não fazemos o fork no DEISI; o repositório fica na ORBIT-TFC e mais tarde recebemos uma lista de pessoas a quem dar acesso. Relatório atualizado (explicação e novo anexo) e NDA preparado para anexar à entrega | Gonçalo (com IA) | [decisoes.md](decisoes.md) |
 
 **Próximos passos:** entrega da 1.ª avaliação intercalar a 13/12; reunião de acompanhamento com a CGI por volta de 17/12; submeter as avaliações às apresentações dos colegas no Moodle (mínimo de 25 por aluno).
